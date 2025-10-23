@@ -1,3 +1,0 @@
-- [Segment Tree](./Segment%20Tree)
-- [Fenwick Tree](./Fenwick%20Tree)
-- [Trie](./Trie)

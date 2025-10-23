@@ -1,1 +1,0 @@
-[Randomize Algorithm](./Randomize.md)

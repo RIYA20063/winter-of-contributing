@@ -1,2 +1,0 @@
-Libraries Used - Pyplot of Matplotlib 
-The Library is imported as : import matplotlib.pyplot as plt 

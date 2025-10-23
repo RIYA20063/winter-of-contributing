@@ -1,4 +1,0 @@
-- [Errors in C++](Errors-in-CPP.md)
-- [Error Audio](./Error_Audio.md)
-- [Error Video](./Error_Video.md)
-- [Runtime Errors in C_C++](./runtimeerror.md)

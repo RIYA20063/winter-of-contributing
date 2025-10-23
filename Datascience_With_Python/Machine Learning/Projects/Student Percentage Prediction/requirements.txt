@@ -1,7 +1,0 @@
-Libraries used
-
--Pandas
--Matplotlib
--Numpy
--sklearn
--math
